@@ -18,7 +18,7 @@ return harga;
 }
 
 public int hitungNilai() {
-return berat * harga;
+return 0;
 }
 }
 
